@@ -5,8 +5,8 @@ import matplotlib.pyplot as plt
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--n_simulations', type=int, default=10000, help='Number of simulations to run')
-parser.add_argument('--n_sample', type=int, default=500, help='Number of samples per simulation')
-parser.add_argument('--d', type=int, default=150, help='Number of regressors')
+parser.add_argument('--n_sample', type=int, default=300, help='Number of samples per simulation')
+parser.add_argument('--d', type=int, default=90, help='Number of regressors')
 parser.add_argument('--seed', type=int, default=1234, help='Random seed for reproducibility')
 parser.add_argument('--save_plot', type=int, default=0, help='Save plot flag (1: save, 0: do not save)')
 args = parser.parse_args()
